@@ -1,0 +1,7 @@
+C:\Users\USER1\source\repos\SWITCH\SWITCH\bin\Debug\SWITCH.exe.config
+C:\Users\USER1\source\repos\SWITCH\SWITCH\bin\Debug\SWITCH.exe
+C:\Users\USER1\source\repos\SWITCH\SWITCH\bin\Debug\SWITCH.pdb
+C:\Users\USER1\source\repos\SWITCH\SWITCH\obj\Debug\SWITCH.csproj.AssemblyReference.cache
+C:\Users\USER1\source\repos\SWITCH\SWITCH\obj\Debug\SWITCH.csproj.CoreCompileInputs.cache
+C:\Users\USER1\source\repos\SWITCH\SWITCH\obj\Debug\SWITCH.exe
+C:\Users\USER1\source\repos\SWITCH\SWITCH\obj\Debug\SWITCH.pdb
